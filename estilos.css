@@ -1,26 +1,29 @@
 header{
     background-color:rgb(48, 48, 48) ;
-    line-height: 10px;
+    line-height: 25px;
     color: white;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: sans-serif ;
     text-align: center;
     padding: 1px;
+    
    
    
 }
 body{
-    background-color: lightgray;
+    background-color: rgb(243, 243, 243);
     margin: 0;
     padding: 0;
 }
 
 .cuadro{
     width: 500px;
-    margin: 50px auto;
-    background-color: white;
+    margin: 30px auto;
+    background-color: rgb(254, 254, 254);
     border-radius: 15px;
     padding: 20px;
     text-align: center;
+    box-shadow: 0 0 15px 2px rgba(0, 0, 0, 0.12);
+    font-family: sans-serif;
 }
 
 .foto{
@@ -34,11 +37,13 @@ body{
 h2{
     color: rgb(98, 97, 97);
     text-align: justify;
+    font-family: sans-serif;
 }
 
 ul{
     text-align: left;
     color: gray;
+    font-family: sans-serif;
 }
 button{
     background-color: rgb(48, 48, 48);
@@ -47,13 +52,16 @@ button{
     padding: 10px 20px;
     border-radius: 5px;
     cursor: pointer;
+    font-family: sans-serif;
 }
 
 footer{
     text-align: center;
+    font-family: sans-serif;
 }
 p{
     color: rgb(65, 64, 64);
+    font-family: sans-serif;
     
 }
 
@@ -61,4 +69,10 @@ a{
     color: rgb(48, 48, 48);
    
     padding: 20px;
+
+    font-family: sans-serif;
+}
+
+.parrafo{
+    font-size: 15px ;
 }
